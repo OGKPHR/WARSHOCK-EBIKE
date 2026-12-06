@@ -1,0 +1,3 @@
+# Original phone photos contain GPS location data. Never commit them.
+photos/
+preview.jpg
